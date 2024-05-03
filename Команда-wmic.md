@@ -1,6 +1,6 @@
 ## **Важно**
 
-- **Помощната програма за команден ред на WMI (WMIC) е отхвърлена от Windows 10, версия 21H1 и от 21H1 полугодишно издание на канала на Windows Server. Тази помощна програма е заменена от Windows PowerShell за WMI (вижте [Глава 7—Работа с WMI](https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/07-working-with-wmi) ). Това отхвърляне се прилага само за помощната програма за командния ред на WMI (WMIC); Самият Windows Management Instrumentation (WMI) не е засегнат.**
+- **Помощната програма за команден ред на WMI (WMIC) е отхвърлена от Windows 10, версия 21H1 и от 21H1 полугодишно издание на канала на Windows Server. Тази помощна програма е заменена от Windows PowerShell за WMI. Това отхвърляне се прилага само за помощната програма за командния ред на WMI (WMIC); Самият Windows Management Instrumentation (WMI) не е засегнат.**
 
 ## ***Синтаксис***
 
