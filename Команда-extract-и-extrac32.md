@@ -1,8 +1,6 @@
 - **В Windows Server 2016 и по-нова версия и в Windows 10 програмният файл Extract.exe нито се предоставя, нито се поддържа. Той е заменен от Extrac32.exe, първоначално част от Internet Explorer, сега част от операционната система.**
 
-## **Синтаксис**
-
-- **Extract.exe**
+## **Синтаксис на Extract.exe**
 
 ```sh
 extract [/y] [/a] [/d | /e] [/l dir] cabinet [filename ...]
